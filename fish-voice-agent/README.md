@@ -8,7 +8,7 @@ A general chat voice agent ("Finn", English, greets you first), built on [Fish A
    export FISH_API_KEY="your_api_key"
    ```
 
-2. Create and publish the agent (run once):
+2. Create and publish the agent (run once). Already done: the agent is `f62d516181f441398afd86ea388f97a0`, so skip to step 3 with that id.
 
    ```bash
    node create-agent.mjs
